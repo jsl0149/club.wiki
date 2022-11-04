@@ -17,15 +17,19 @@
 
 # 메인화면
 
-![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/76390004/199544811-0bc23309-a2ac-4d46-a2aa-afe116a06939.gif)
-
+![메인페이지 검색](https://user-images.githubusercontent.com/76390004/199928329-787102fb-dd47-414f-9732-a3c803368380.gif)
 
 - 동아리 검색
   - 동아리명으로 동아리를 검색할 수 있습니다.
+
+![image](https://user-images.githubusercontent.com/76390004/199928069-4ed665ea-c1c1-4a91-8ed5-562dd017d8f4.png)
 - 동아리 생성
   - 동아리 생성 버튼을 눌러 동아리를 생성할 수 있습니다.
 - 마이페이지
   - 마이페이지 버튼을 눌러 마이페이지로 이동할 수 있습니다.
+
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/76390004/199544811-0bc23309-a2ac-4d46-a2aa-afe116a06939.gif)
+
 - 좌측
   - 스크롤을 하여 가입한 동아리들을 확인할 수 있습니다.
     - 동아리를 클릭하면 해당 동아리 페이지로 이동합니다.
