@@ -17,7 +17,7 @@
 
 # 메인화면
 
-![메인페이지 검색](https://user-images.githubusercontent.com/76390004/199928329-787102fb-dd47-414f-9732-a3c803368380.gif)
+![검색](https://user-images.githubusercontent.com/76390004/200128354-1fba91d0-591a-4742-a99a-1508b648a89b.gif)
 
 - 동아리 검색
   - 동아리명으로 동아리를 검색할 수 있습니다.
